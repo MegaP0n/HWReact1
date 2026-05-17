@@ -1,0 +1,42 @@
+.landing-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero-button {
+  background: #0dad92;
+  color: rgb(5, 37, 49);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  
+  transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+  background: rgb(5, 37, 49);
+  color: #0dad92;
+}
+
+.for-what, .WhereUsed, .example {
+  text-align: left;
+  background: rgb(5, 37, 49);
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.example p {
+  font-family: monospace;
+  margin: 0.25rem 0;
+}
